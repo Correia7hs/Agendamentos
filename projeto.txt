@@ -1,0 +1,20 @@
+Um médico está melhorando o processo de agendamento de consultas, a fim de evitar transtornos de-
+correntes de esquecimentos de sua secretária.
+
+Basicamente, o médico precisa de:
+1. Cadastramento de pacientes (código, nome paciente, nome convênio, telefones fixo e celular).
+Não podem existir pacientes com código repetido. Criar um arquivo, chamado paciente.dat.
+2. Agendamento (data, hora, código do paciente, tipo consulta — Normal ou Retorno).
+Não podem existir duas consultas agendadas para o mesmo dia e horário. Criar um arquivo chama-
+do agenda.dat.
+3. Alteração de pacientes.
+Informe o código do paciente. Se encontrar paciente gravado no arquivo de Pacientes, altere seus
+dados. Usar o arquivo paciente.dat gerado no item 1.
+4. Visualização de consultas.
+Mostre todas as consultas agendadas (inclusive o nome do paciente). Usar os arquivos paciente.dat
+e agenda.dat, criados nos itens 1 e 2.
+5. Geração de arquivo auxiliar
+Paralelamente ao seu trabalho, outra empresa está desenvolvendo uma aplicação que, no dia da
+consulta, envia uma mensagem ao telefone celular do paciente, alertando-o sobre o horário agen-
+dado com o médico. Você, então, deverá gerar para essa aplicação um arquivo de texto, contendo
+nome do paciente, data da consulta e horário da consulta (separe cada dado por um hífen).

@@ -1,0 +1,6 @@
+Structs necessárias:
+Cliente(código,nome,convênio,fixo,celular)
+Agendamento(Data,hora,codigo do paciente, tipo de consulta: Normal - Revisão)
+Arquivos necessários:
+pacientes.dat - Arquivo binário usado para registrar pacientes
+
